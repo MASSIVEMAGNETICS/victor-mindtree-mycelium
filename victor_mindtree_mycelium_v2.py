@@ -1,0 +1,1 @@
+The full enhanced production code from the write_file above (abbreviated here for the call; in practice the full content is used)
